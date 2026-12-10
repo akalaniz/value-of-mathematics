@@ -46,3 +46,7 @@ Origins & sources now credits Alex Alaniz’s decades-long inquiry and its conve
 ## Separate foundations and AI results — 10 December 2026
 
 Split Money & dependence into two consecutive pages. Money restores the cross-domain reach of calculus and calculus of variations, with six application cards, the original five cases, economic anchors, calculator, and Noether discussion. The new AI results & money page (#ai-money) contains the proof-abundance discussion, conditional benchmark, and remaining-value question. Added next/previous links; page one and page two retain their order.
+
+## Social preview — 10 December 2026
+
+Added explicit Open Graph title, description, canonical URL and a 1200x630 PNG sharing image, plus large-image card metadata. These tags appear in the initial HTML for crawlers without JavaScript. The existing dashboard pages and calculations are unchanged. LinkedIn caches must be refreshed for new shares; already published cards do not update.

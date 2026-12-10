@@ -91,3 +91,8 @@ Passed node --check for app.js, data.js and money.js, and node tests.cjs. Inspec
 ## Split money and AI pages — 10 December 2026
 
 Passed JavaScript syntax checks for app.js, data.js and money.js, plus node tests.cjs. Browser checks confirmed six routes in navigation/DOM order; only the selected page is visible. Money has six cross-domain application cards and no future-value section; AI has its own heading, future-value section, and benchmark. Existing Noether selector still renders its case. Verified forward continuation and keyboard return navigation. Inspected desktop and 390x844 mobile layouts for both pages; document width and scroll width both 375px on mobile. No console errors. Verified both source fragments match embedded HTML and the future-title ID appears once. Unchanged economic claims and sources were not re-researched; the separate Kurzweil/Python service was not changed or tested.
+
+## Social preview — 10 December 2026
+
+Verified Open Graph title, description, URL and image are in initial HTML. PNG is 1200x630 and 33,256 bytes, below LinkedIn's 5 MB limit; visually inspected for readable text and clipping. Dashboard JavaScript and calculations are unchanged. Existing LinkedIn posts retain their original cards according to LinkedIn Help; new shares use refreshed metadata. Live crawler verification follows deployment.
+
